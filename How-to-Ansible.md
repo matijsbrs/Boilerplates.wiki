@@ -1,5 +1,5 @@
 > For this How to it is assumed that 3 ubuntu/debian systems are ready to use. 1 as the ansible host and 2 as remote nodes (node-107,108)
-> Both remote hosts have opensshd running and a user admin with password admin2020
+> Both remote hosts have opensshd running and a user admin with password admin_pass
 
 # Why Ansible?
 * It is free ;-)
@@ -51,14 +51,14 @@ Create a file named: `inventory.yaml` with the following content:
 nodes:
   hosts:
     node-107:
-      ansible_host: 172.16.2.195
+      ansible_host: 172.16.2.1
     node-108:
-      ansible_host: 172.16.2.196
+      ansible_host: 172.16.2.2
       
   vars:
     ansible_ssh_user: "admin"
-    ansible_ssh_pass: "admin2020"
-    ansible_become_pass: "admin2020"
+    ansible_ssh_pass: "admin_pass"
+    ansible_become_pass: "admin_pass"
 ```
 
 ## Setting up a basic configuration
