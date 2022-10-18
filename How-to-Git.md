@@ -1,0 +1,74 @@
+# Tips and tricks for GIT users
+Basic git tips 'n tricks
+
+### git clone
+Clone / get a project from the iot-core repository. 
+
+```
+$ git clone https://github.com/matijsbrs/Boilerplates.git 
+```
+
+### git Tagging
+Git tags allow for tagging specific points in the repositories history. 
+Git tags can be used locally and if pushed to the repository be used as a 'Tagged' version
+
+list the tags:
+```
+$ git tag
+v2.0.0
+v2.0.1
+v2.0.2
+v2.1.0
+v2.1.1
+~
+~
+```
+
+using -l one can filter tags
+```
+$ git tag -l "v2.1*"
+v2.1.0
+v2.1.1
+~
+~
+~
+```
+
+To 'place' an annotated tag:
+
+```
+$ git tag -a v2.1.2 -m "minor updates and new features v2.1.2"
+```
+
+Creating a tags on the main repository.
+
+```
+$ git push origin <tagname>
+$ git push origin v2.1.2
+Counting objects: 19, done.
+Delta compression using up to 8 threads.
+Compressing objects: 100% (14/14), done.
+Writing objects: 100% (19/19), 8.17 KiB | 0 bytes/s, done.
+Total 19 (delta 5), reused 0 (delta 0)
+To git@github.com/matijsbrs/Boilerplates.git
+ * [new tag]         v2.1.2 -> v2.1.2
+
+```
+
+### Versioning / convention
+v1.2.3 ( major.minor.build )
+
+A major update
+   Contains new features not compatible with the previous version.
+
+A minor update
+   Contains improvements and new features and is still fully compatible 
+   with the previous version. 
+   (eg no changes to the api for example)
+  
+A build update
+    The build updates contain small updates tweaks en such. 
+    These are fully compatible with the minor version.
+
+
+
