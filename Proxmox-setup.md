@@ -1,4 +1,7 @@
-# Setting up proxmox
+# Setting up Proxmox
+The beginning of the year I had to install a Proxmox server. In the pursuit of efficiency the decision was made to prefer LXC Containers over 'true' VM's 
+This worked out great, with exceptional performance. <br>
+The only problem I ran into was the open file limits. This wiki page describes a way to overcome the issue. 
 
 ## Changing the openfile limits
 To fix the openfiles limit issue on the physical host (the pve) do:<br>
