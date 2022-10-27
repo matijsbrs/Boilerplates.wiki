@@ -70,5 +70,14 @@ A build update
     The build updates contain small updates tweaks en such. 
     These are fully compatible with the minor version.
 
+# Visualstudio 2022
+Visual studio had great support for git, but some of the items are a bit hidden. 
+This section contains some of the features I use. 
 
-
+## Tagging in VS22
+Got to the **team explorer -> Git Repository -> under your branch -> right click -> New tag** 
+![new tag](https://github.com/matijsbrs/Boilerplates/Resources/images/1.VS22.newtag.png)
+Now go to: **Git changes -> three dots -> push all tags to origin**
+![push tag](https://github.com/matijsbrs/Boilerplates/Resources/images/2.VS22.pushtag.png)
+Your tags are now pushed
+![tags pushed](https://github.com/matijsbrs/Boilerplates/Resources/images/3.VS22.pushed.png)
