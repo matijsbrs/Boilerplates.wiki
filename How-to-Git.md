@@ -77,12 +77,12 @@ This section contains some of the features I use.
 ## Tagging in VS22
 Got to the **team explorer -> Git Repository -> under your branch -> right click -> New tag** 
 
-![new tag](https://github.com/matijsbrs/Boilerplates/Resources/images/1.VS22.newtag.png)
+![new tag](https://github.com/matijsbrs/Boilerplates/blob/main/Resources/images/1.VS22.newtag.png)
 
 Now go to: **Git changes -> three dots -> push all tags to origin**
 
-![push tag](https://github.com/matijsbrs/Boilerplates/Resources/images/2.VS22.pushtag.png)
+![push tag](https://github.com/matijsbrs/Boilerplates/blob/main/Resources/images/2.VS22.pushtag.png)
 
 Your tags are now pushed
 
-![tags pushed](https://github.com/matijsbrs/Boilerplates/Resources/images/3.VS22.pushed.png)
+![tags pushed](https://github.com/matijsbrs/Boilerplates/blob/main/Resources/images/3.VS22.pushed.png)
