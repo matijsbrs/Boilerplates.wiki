@@ -70,6 +70,17 @@ A build update
     The build updates contain small updates tweaks en such. 
     These are fully compatible with the minor version.
 
+## Fix a git detached head
+When you get a message telling you, you are no longer attached to a branch. This usually is the result of you checking out a single commit in the history. (in this case previous to the HEAD release)
+
+Fixing the problem is simple. 
+Assuming you want to keep your changes do the following:
+
+1. Create a temporary branch: `git branch temp`
+2. Checkout the master / main branch: `git checkout main`
+3. Now merge with the local branch: `git merge temp`
+4. You can now push your changes. 
+
 # Visualstudio 2022
 Visual studio had great support for git, but some of the items are a bit hidden. 
 This section contains some of the features I use. 
