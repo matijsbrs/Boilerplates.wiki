@@ -8,6 +8,12 @@ Clone / get a project from the iot-core repository.
 $ git clone https://github.com/matijsbrs/Boilerplates.git 
 ```
 
+Clone / get a project which includes submodules.
+> Note that the boilerplates project currently doesn't have submodules.
+```
+$ git clone --recursive -j8 https://github.com/matijsbrs/Boilerplates.git
+```
+
 ### git Tagging
 Git tags allow for tagging specific points in the repositories history. 
 Git tags can be used locally and if pushed to the repository be used as a 'Tagged' version
