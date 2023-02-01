@@ -61,6 +61,30 @@ To git@github.com/matijsbrs/Boilerplates.git
 
 ```
 
+### Credential.helper
+If you push multiple times a day it can get a little cumbersome to retype your super secure 40 character password over and over again. 
+A simple trick I use is the git credential helper. There are multiple ways to do this. In this example I'll show the permanent option and the cached option.
+
+**The most stored option is: **
+
+```
+$ git config credential.helper store
+```
+
+It lets you store your credentials. But there is a catch. The credentials are stored in plain text in `~/.git-credentials` only secured by the file system. 
+Which is not a good idea. 
+If the security isn't and issue and long term storage is desired this can be used. 
+
+The second option uses a cached storage:
+
+```
+$ git config credential.helper 'cache --timeout 28800'
+```
+
+This lets you also store your credentials but they are stored in cache and when used with `--timeout 'n seconds'` you can even set a timeout before you have to retype them. Quite a lot more secure than the store option. Personally I like a timeout of 28800 which is equal to 8 hours. but you can change it if you so desire or even omit the timeout all together. 
+
+The credentials are stored as soon as you've entered them when pushing your code.
+
 ### Versioning / convention
 v1.2.3 ( major.minor.build )
 
