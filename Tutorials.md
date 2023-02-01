@@ -1,9 +1,8 @@
-# Tutorials
+The first tutorial is a fact 🎉 🥳 ! 
 
-I plan on added more tutorials to the Boilerplate code examples
-At least the first one is a fact 🎉 🥳 ! 
+***
 
-## .NET programming with Microsoft's Visual Studio Code (VSCode)
+# .NET Programming with Microsoft's Visual Studio Code (VSCode)
 
 In this project I'll show how to setup a .NET Solution with multiple projects and show how to build and execute it. 
 
