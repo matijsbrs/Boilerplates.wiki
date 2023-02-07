@@ -4,13 +4,13 @@ Basic git tips 'n tricks
 ### git clone
 Clone / get a project from the iot-core repository. 
 
-```
+```bash
 $ git clone https://github.com/matijsbrs/Boilerplates.git 
 ```
 
 Clone / get a project which includes submodules.
 > Note that the boilerplates project currently doesn't have submodules.
-```
+```bash
 $ git clone --recursive -j8 https://github.com/matijsbrs/Boilerplates.git
 ```
 
@@ -28,7 +28,7 @@ v2.1.0
 v2.1.1
 ~
 ~
-```
+```text
 
 using -l one can filter tags
 ```
@@ -38,7 +38,7 @@ v2.1.1
 ~
 ~
 ~
-```
+```text
 
 To 'place' an annotated tag:
 
@@ -48,7 +48,7 @@ $ git tag -a v2.1.2 -m "minor updates and new features v2.1.2"
 
 Creating a tags on the main repository.
 
-```
+```bash
 $ git push origin <tagname>
 $ git push origin v2.1.2
 Counting objects: 19, done.
@@ -67,7 +67,7 @@ A simple trick I use is the git credential helper. There are multiple ways to do
 
 **The most stored option is: **
 
-```
+```bash
 $ git config credential.helper store
 ```
 
@@ -77,7 +77,7 @@ If the security isn't and issue and long term storage is desired this can be use
 
 The second option uses a cached storage:
 
-```
+```bash
 $ git config credential.helper 'cache --timeout 28800'
 ```
 
@@ -110,6 +110,21 @@ Assuming you want to keep your changes do the following:
 2. Checkout the master / main branch: `git checkout main`
 3. Now merge with the local branch: `git merge temp`
 4. You can now push your changes. 
+
+## Stop/start tracking changes of a file
+In some cases it might be preferable to add a file to the repository but not track the changes made to the file. 
+In this case putting the file in the .gitignore list isn't the solution. one can change the update index with the following command. 
+
+```bash
+git update-index --assume-unchanged [<file> ...]
+```
+
+When the file needs to be tracked again the following command will re-enable the tracking again. 
+
+```bash
+git update-index --no-assume-unchanged [<file> ...]
+```
+
 
 # Visualstudio 2022
 Visual studio had great support for git, but some of the items are a bit hidden. 
