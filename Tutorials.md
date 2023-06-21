@@ -9,3 +9,9 @@ In this project I'll show how to setup a .NET Solution with multiple projects an
 > I'm planning on creating a tutorial on how to Dockerize the program shortly.
 
 Start here: 👉 [Your first VScode dotnet project](https://github.com/matijsbrs/Boilerplates/blob/main/Programming/dotnet/README.md)
+
+***
+
+# Add a swapfile to a running Linux machine.
+
+Sometimes your :computer: just run out of RAM. with 5 easy steps you can add a swapfile and buy some time to fix the memory issue. 
