@@ -15,4 +15,4 @@ Start here: 👉 [Your first VScode dotnet project](https://github.com/matijsbrs
 # Add a swapfile to a running Linux machine.
 
 Sometimes your :computer: just run out of RAM. with 5 easy steps you can add a swapfile and buy some time to fix the memory issue. 
-Start here: 👉 [Start swapping](../Adding-a-Swapfile-to-linux)
+Start here: 👉 [Start swapping](./Adding-a-Swapfile-to-linux)
