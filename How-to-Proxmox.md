@@ -12,3 +12,25 @@ the current layout ensures high performance without the need of large servers.
 A disadvantage of the LXC approach is the fact that the Kernel of the Server (PVE) needs to handle all the heavy lifting. In some cases this can lead to resource limits. A common issue is the limit of open files. <br>
 To fix this problem some settings need to be changed. <br>
 see: [Setup proxmox](Proxmox-setup#changing-the-openfile-limits)
+
+## Remove a node from a cluser
+```bash
+root@pve:~# systemctl stop pve-cluster corosync
+root@pve:~# pmxcfs -l
+[main] notice: forcing local mode (although corosync.conf exists)
+root@pve:~# tar -zcvf etc_corosync.tar.gz /etc/corosync/*
+tar: Removing leading `/' from member names
+/etc/corosync/authkey
+tar: Removing leading `/' from hard link targets
+/etc/corosync/corosync.conf
+root@pve:~# rm /etc/corosync/*
+root@pve:~# tar -zcvf corosync_conf.tar.gz /etc/pve/corosync.conf
+tar: Removing leading `/' from member names
+/etc/pve/corosync.conf
+root@pve:~# rm /etc/pve/corosync.conf
+root@pve:~# killall pmxcfs
+root@pve:~# systemctl start pve-cluster
+root@pve:~# pvecm status
+Error: Corosync config '/etc/pve/corosync.conf' does not exist - is this node part of a cluster?
+root@pve:~#
+```
